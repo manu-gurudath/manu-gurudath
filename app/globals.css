@@ -366,6 +366,11 @@ p {
   color: var(--ink-muted);
 }
 
+.timeline__detail::before {
+  content: "  •  ";
+  white-space: pre;
+}
+
 .cert {
   font-size: 15px;
   line-height: 1.45;
@@ -838,5 +843,19 @@ p {
   .timeline__row {
     grid-template-columns: 52px minmax(0, 1fr);
     gap: 14px;
+  }
+
+  .role__position,
+  .cert__issuer,
+  .timeline__detail {
+    display: block;
+  }
+
+  .cert__name {
+    margin-left: 0;
+  }
+
+  .timeline__detail::before {
+    content: none;
   }
 }

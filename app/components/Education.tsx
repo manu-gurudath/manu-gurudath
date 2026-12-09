@@ -59,7 +59,7 @@ function CertLine({ cert }: { cert: Cert }) {
       <span className="cert__name">{cert.name}</span>
       {cert.href && (
         <>
-          {" "}
+          {"\u00a0"}
           <svg
             className="cert__arrow"
             viewBox="0 0 24 24"
@@ -116,14 +116,10 @@ export function Education() {
         <Row year="Present">
           <div className="timeline__school">
             <h3>University of California, Riverside</h3>
-            <p>{"Computer Science  •  Expected graduation 2030"}</p>
-          </div>
-        </Row>
-
-        <Row year="2026">
-          <div className="timeline__school">
-            <h3>Irvine High School</h3>
-            <p>Graduated in June</p>
+            <p>
+              Computer Science
+              <span className="timeline__detail">Expected graduation 2030</span>
+            </p>
           </div>
         </Row>
 
