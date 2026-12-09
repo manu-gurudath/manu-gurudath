@@ -839,4 +839,8 @@ p {
     grid-template-columns: 52px minmax(0, 1fr);
     gap: 14px;
   }
+
+  .role__position {
+    display: block;
+  }
 }
