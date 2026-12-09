@@ -9,6 +9,7 @@ const SKILLS = [
   { name: "Expo", icon: "/skills/expo.png" },
   { name: "CSS", icon: "/skills/css.png" },
   { name: "Next.JS", icon: "/skills/nextjs.png" },
+  { name: "C++", icon: "/skills/cpp.png" },
 ];
 
 export function Skills() {
