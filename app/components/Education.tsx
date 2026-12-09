@@ -120,13 +120,6 @@ export function Education() {
           </div>
         </Row>
 
-        <Row year="2026">
-          <div className="timeline__school">
-            <h3>Irvine High School</h3>
-            <p>Graduated in June</p>
-          </div>
-        </Row>
-
         <Row year="2025">
           {CERTS_2025.map((cert) => (
             <CertLine cert={cert} key={`${cert.issuer}-${cert.name}`} />
