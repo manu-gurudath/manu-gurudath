@@ -20,9 +20,9 @@
 ### `🔥 About me`
 
 - 🌎 &nbsp; Los Angeles, California
+- 🎓 &nbsp; University of California, Riverside
 - 🏦 &nbsp; Software engineer @ [HCB](https://hackclub.com/fiscal-sponsorship/)
-- 👴 &nbsp; Technology tutor @ Lakeview Senior Center
-- 🎢 &nbsp; I enjoy music, graphic design, and traveling
+- 🎢 &nbsp; I enjoy music, traveling, and graphic design
 
 ### `👀 Top projects`
 
