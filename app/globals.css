@@ -249,13 +249,18 @@ p {
   align-items: center;
   gap: 6px;
   width: fit-content;
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
   list-style: none;
   font-family: var(--mono);
   font-size: 11.5px;
   letter-spacing: 0.06em;
   color: var(--ink-soft);
   cursor: pointer;
-  transition: color 200ms ease;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease;
 }
 
 .full-profile__toggle::-webkit-details-marker {
@@ -264,6 +269,7 @@ p {
 
 .full-profile__toggle:hover {
   color: var(--accent);
+  border-color: var(--accent-line);
 }
 
 .full-profile:not([open]) .full-profile__hide,
