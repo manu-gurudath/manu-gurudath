@@ -13,7 +13,8 @@ import { StatesVisited } from "./components/StatesVisited";
 import { TvShows } from "./components/TvShows";
 
 export default async function Home({ searchParams }: PageProps<"/">) {
-  const compact = (await searchParams).utm_source === "ig";
+  const { utm_source, utm_content } = await searchParams;
+  const compact = utm_source === "ig" && utm_content === "link_in_bio";
   const profile = (
     <>
       <Skills />

@@ -237,7 +237,7 @@ p {
 }
 
 /* ==========================================================================
-   Full profile — collapsed behind a toggle for `?utm_source=ig`
+   Full profile — collapsed behind a toggle for Instagram bio visitors
    ========================================================================== */
 
 .full-profile {
@@ -245,6 +245,9 @@ p {
 }
 
 .full-profile__toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   width: fit-content;
   list-style: none;
   font-family: var(--mono);
@@ -266,6 +269,16 @@ p {
 .full-profile:not([open]) .full-profile__hide,
 .full-profile[open] .full-profile__show {
   display: none;
+}
+
+.full-profile__arrow {
+  width: 12px;
+  height: 12px;
+  transition: transform 200ms ease;
+}
+
+.full-profile[open] .full-profile__arrow {
+  transform: rotate(180deg);
 }
 
 .full-profile__body {
@@ -862,7 +875,8 @@ p {
     stroke-dashoffset: 0;
   }
 
-  .now__bar-fill {
+  .now__bar-fill,
+  .full-profile__arrow {
     transition: none;
   }
 
