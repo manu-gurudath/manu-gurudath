@@ -27,7 +27,7 @@ const SHOWS = [
 export function TvShows() {
   return (
     <section className="section shows">
-      <SectionHead index="06" label="Favorite TV shows" />
+      <SectionHead label="Favorite TV shows" />
       <div className="shows__grid">
         {SHOWS.map((show) => (
           <a

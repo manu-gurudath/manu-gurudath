@@ -4,7 +4,7 @@ import { SectionHead } from "./SectionHead";
 export function Experience() {
   return (
     <section className="section experience">
-      <SectionHead index="03" label="Experience" />
+      <SectionHead label="Experience" />
 
       <div className="role">
         <span className="role__dates">May 2024 — Present</span>

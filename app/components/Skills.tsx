@@ -15,7 +15,7 @@ const SKILLS = [
 export function Skills() {
   return (
     <section className="section skills">
-      <SectionHead index="01" label="Skills" />
+      <SectionHead label="Skills" />
       <div className="skills__list">
         {SKILLS.map((skill) => (
           <span className="skill" key={skill.name}>

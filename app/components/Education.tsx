@@ -110,7 +110,7 @@ function Row({
 export function Education() {
   return (
     <section className="section education">
-      <SectionHead index="02" label="Education & certifications" />
+      <SectionHead label="Education & certifications" />
 
       <div className="timeline">
         <Row year="Present">

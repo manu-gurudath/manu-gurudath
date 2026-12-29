@@ -38,7 +38,7 @@ const PROJECTS = [
 export function Projects() {
   return (
     <section className="section projects">
-      <SectionHead index="04" label="Projects" className="projects__head" />
+      <SectionHead label="Projects" className="projects__head" />
 
       <div className="projects__grid">
         {PROJECTS.map((project) => (

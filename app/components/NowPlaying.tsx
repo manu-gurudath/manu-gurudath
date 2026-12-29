@@ -118,7 +118,6 @@ export function NowPlaying() {
   return (
     <section className="section now">
       <SectionHead
-        index="05"
         label="Currently playing"
         trailing={
           isLive ? (
