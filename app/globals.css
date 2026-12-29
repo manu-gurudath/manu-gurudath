@@ -294,13 +294,19 @@ p {
   padding-top: 40px;
 }
 
+.full-profile__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
 @media (min-width: 561px) {
   .full-profile__toggle {
     margin: 0 auto;
   }
 
-  .full-profile .masthead__blurb {
-    align-self: center;
+  .full-profile__intro {
+    align-items: center;
     text-align: center;
   }
 }

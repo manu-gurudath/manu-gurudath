@@ -27,12 +27,18 @@ function useLocalTime() {
   return localTime;
 }
 
-export function Blurb() {
+export function Intro() {
   return (
-    <p className="masthead__blurb rise" style={{ animationDelay: "180ms" }}>
-      With a passion for building things, I&apos;m always looking for new
-      opportunities to learn and grow.
-    </p>
+    <>
+      <p className="masthead__blurb rise" style={{ animationDelay: "180ms" }}>
+        With a passion for building things, I&apos;m always looking for new
+        opportunities to learn and grow.
+      </p>
+
+      <p className="masthead__role rise" style={{ animationDelay: "260ms" }}>
+        Financial Software Engineer @ HCB
+      </p>
+    </>
   );
 }
 
@@ -84,11 +90,7 @@ export function Masthead({ compact = false }: { compact?: boolean }) {
         Manu Gurudath.
       </h1>
 
-      {!compact && <Blurb />}
-
-      <p className="masthead__role rise" style={{ animationDelay: "260ms" }}>
-        Financial Software Engineer @ HCB
-      </p>
+      {!compact && <Intro />}
 
       <div className="masthead__links rise" style={{ animationDelay: "340ms" }}>
         <a
