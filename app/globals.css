@@ -237,6 +237,56 @@ p {
 }
 
 /* ==========================================================================
+   Full profile — collapsed behind a toggle for `?utm_source=ig`
+   ========================================================================== */
+
+.full-profile {
+  margin-top: -40px;
+}
+
+.full-profile__toggle {
+  width: fit-content;
+  list-style: none;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: color 200ms ease;
+}
+
+.full-profile__toggle::-webkit-details-marker {
+  display: none;
+}
+
+.full-profile__toggle:hover {
+  color: var(--accent);
+}
+
+.full-profile:not([open]) .full-profile__hide,
+.full-profile[open] .full-profile__show {
+  display: none;
+}
+
+.full-profile__body {
+  display: flex;
+  flex-direction: column;
+  gap: 76px;
+  padding-top: 40px;
+}
+
+@media (min-width: 561px) {
+  .full-profile__toggle {
+    margin: 0 auto;
+  }
+
+  .full-profile .masthead__blurb {
+    align-self: center;
+    text-align: center;
+  }
+}
+
+/* ==========================================================================
    Sections
    ========================================================================== */
 
@@ -832,7 +882,8 @@ p {
     padding: 36px 22px 96px;
   }
 
-  .shell {
+  .shell,
+  .full-profile__body {
     gap: 60px;
   }
 

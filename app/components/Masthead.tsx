@@ -27,7 +27,16 @@ function useLocalTime() {
   return localTime;
 }
 
-export function Masthead() {
+export function Blurb() {
+  return (
+    <p className="masthead__blurb rise" style={{ animationDelay: "180ms" }}>
+      With a passion for building things, I&apos;m always looking for new
+      opportunities to learn and grow.
+    </p>
+  );
+}
+
+export function Masthead({ compact = false }: { compact?: boolean }) {
   const localTime = useLocalTime();
 
   const share = async () => {
@@ -75,10 +84,7 @@ export function Masthead() {
         Manu Gurudath.
       </h1>
 
-      <p className="masthead__blurb rise" style={{ animationDelay: "180ms" }}>
-        With a passion for building things, I&apos;m always looking for new
-        opportunities to learn and grow.
-      </p>
+      {!compact && <Blurb />}
 
       <p className="masthead__role rise" style={{ animationDelay: "260ms" }}>
         Financial Software Engineer @ HCB

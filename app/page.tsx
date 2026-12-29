@@ -4,21 +4,36 @@ import { Education } from "./components/Education";
 import { Experience } from "./components/Experience";
 import { Flights } from "./components/Flights";
 import { Footer } from "./components/Footer";
-import { Masthead } from "./components/Masthead";
+import { FullProfile } from "./components/FullProfile";
+import { Blurb, Masthead } from "./components/Masthead";
 import { NowPlaying } from "./components/NowPlaying";
 import { Projects } from "./components/Projects";
 import { Skills } from "./components/Skills";
 import { StatesVisited } from "./components/StatesVisited";
 import { TvShows } from "./components/TvShows";
 
-export default function Home() {
+export default async function Home({ searchParams }: PageProps<"/">) {
+  const compact = (await searchParams).utm_source === "ig";
+  const profile = (
+    <>
+      <Skills />
+      <Education />
+      <Experience />
+    </>
+  );
+
   return (
     <main className="page">
       <div className="shell">
-        <Masthead />
-        <Skills />
-        <Education />
-        <Experience />
+        <Masthead compact={compact} />
+        {compact ? (
+          <FullProfile>
+            <Blurb />
+            {profile}
+          </FullProfile>
+        ) : (
+          profile
+        )}
         <Projects />
         <NowPlaying />
         <TvShows />
